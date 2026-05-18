@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+oft_qwen_sst2/
+.env
